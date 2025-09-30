@@ -1,0 +1,36 @@
+[submodule "zentra-api-gateway"]
+	path = zentra-api-gateway
+	url = https://github.com/faujiahmat/zentra-api-gateway.git
+[submodule "zentra-auth-service"]
+	path = zentra-auth-service
+	url = https://github.com/faujiahmat/zentra-auth-service.git
+[submodule "zentra-cart-service"]
+	path = zentra-cart-service
+	url = https://github.com/faujiahmat/zentra-cart-service.git
+[submodule "zentra-email-service"]
+	path = zentra-email-service
+	url = https://github.com/faujiahmat/zentra-email-service.git
+[submodule "zentra-log-management"]
+	path = zentra-log-management
+	url = https://github.com/faujiahmat/zentra-log-management.git
+[submodule "zentra-notification-service"]
+	path = zentra-notification-service
+	url = https://github.com/faujiahmat/zentra-notification-service.git
+[submodule "zentra-order-service"]
+	path = zentra-order-service
+	url = https://github.com/faujiahmat/zentra-order-service.git
+[submodule "zentra-product-service"]
+	path = zentra-product-service
+	url = https://github.com/faujiahmat/zentra-product-service.git
+[submodule "zentra-proto"]
+	path = zentra-proto
+	url = https://github.com/faujiahmat/zentra-proto.git
+[submodule "zentra-shipping-service"]
+	path = zentra-shipping-service
+	url = https://github.com/faujiahmat/zentra-shipping-service.git
+[submodule "zentra-user-service"]
+	path = zentra-user-service
+	url = https://github.com/faujiahmat/zentra-user-service.git
+[submodule "zentra-vault"]
+	path = zentra-vault
+	url = https://github.com/faujiahmat/zentra-vault.git
